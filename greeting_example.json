@@ -1,0 +1,18 @@
+{
+ "meta": {
+   "event_id": "a1b2c3d4",
+   "timestamp_sending": "2026-01-30T12:00:00Z",
+   "timestamp_schedule": "2026-02-01T12:00:00Z",
+   "salon_name": "Салон красоты №1"
+ },
+ "target": {
+   "messenger": "telegram",
+   "phone": "+375259664970",
+   "type":  "base_greeting"
+ },
+ "content": {
+   "type": "text",
+   "text": "Здравствуйте! Вы записаны в {salon_name} на стрижку {timename_schedule}. Мы вам еще пришлем напоминание."
+ },
+ "retry_count": 0
+}
