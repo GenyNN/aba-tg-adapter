@@ -6,3 +6,4 @@ pika
 aio-pika
 telethon
 tgcrypto
+python-dotenv
